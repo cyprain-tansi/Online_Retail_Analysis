@@ -74,5 +74,5 @@ This project demonstrates how Python and exploratory data analysis can transform
 
 The findings can help the retailer understand its sales performance, product demand, geographical markets, and opportunities for improvement.
 ## 10. Recommendations
-- Reduce dependence on the Uk market
--  Investigate the November sales increase and improve product planning
+- Develop a strategy to reduce dependence on the Uk market.
+-  Investigate the November sales increase and improve product planning.
