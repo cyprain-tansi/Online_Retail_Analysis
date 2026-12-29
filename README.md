@@ -73,3 +73,6 @@ The dataset contains transaction information, including invoice numbers, product
 This project demonstrates how Python and exploratory data analysis can transform retail transaction records into useful commercial insights.
 
 The findings can help the retailer understand its sales performance, product demand, geographical markets, and opportunities for improvement.
+## 10. Recommendations
+- Reduce dependence on the Uk market
+-  Investigate the November sales increase and improve product planning
