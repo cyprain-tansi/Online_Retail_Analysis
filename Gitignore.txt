@@ -1,0 +1,23 @@
+
+# Ignore the original retail dataset
+data/Online_Retail.csv
+data/online_retail.csv
+data/Online_Retail.csv.csv
+
+# Ignore Jupyter temporary files
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+.venv/
+venv/
+
+# Ignore private environment files
+.env
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
